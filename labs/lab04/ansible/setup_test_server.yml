@@ -1,0 +1,14 @@
+- name: Install and start Apache on web servers
+  hosts: php
+  become: yes
+  tasks:
+    - name: Install Apache
+      apt: { name: apache2, state: present, update_cache: yes }
+    - name: Start and enable Apache service
+      service: { name: apache2, state: started, enabled: yes }
+- name: Install PHP
+  hosts: php
+  become: yes
+  tasks:
+    - name: Install PHP-CLI
+      apt: { name: php-cli, state: present, update_cache: yes }
