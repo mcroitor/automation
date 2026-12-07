@@ -1,0 +1,350 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<quiz>
+  <!-- Category for questions -->
+  <question type="category">
+    <category>
+      <text>$course$/10_artifactory</text>
+    </category>
+  </question>
+
+  <question type="multichoice">
+    <name><text>theory_theme10_artifactory_no01</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Which principle helps ensure that the same content is used in both test and production environments?</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html"><text>Build an artifact once and use it at every stage</text></answer>
+    <answer fraction="0" format="html"><text>Rebuild the project with settings selected separately for each environment</text></answer>
+    <answer fraction="0" format="html"><text>Publish different builds under the same tag for all environments</text></answer>
+    <answer fraction="0" format="html"><text>Store files only in temporary Jenkins agent workspaces</text></answer>
+  </question>
+
+  <question type="multichoice">
+    <name><text>theory_theme10_artifactory_no02</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>What distinguishes a package from an artifact in general?</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html"><text>A package is an ecosystem-specific artifact with metadata such as its name, version, and dependencies when applicable</text></answer>
+    <answer fraction="0" format="html"><text>A package is any CI result, even if it has no version or package ecosystem format</text></answer>
+    <answer fraction="0" format="html"><text>A package must contain at least one external dependency to be installed</text></answer>
+    <answer fraction="0" format="html"><text>A package is a repository for binaries in different formats, not an individual artifact</text></answer>
+  </question>
+
+  <question type="multichoice">
+    <name><text>theory_theme10_artifactory_no03</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>How does a specialized package registry typically differ from a universal artifact manager?</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html"><text>A registry targets one ecosystem, while a manager supports different package types</text></answer>
+    <answer fraction="0" format="html"><text>A registry stores source code, while a manager stores only compiled binaries</text></answer>
+    <answer fraction="0" format="html"><text>A registry supports different formats, while a manager supports only one protocol</text></answer>
+    <answer fraction="0" format="html"><text>A manager only routes requests, while a registry always stores all files locally</text></answer>
+  </question>
+
+  <question type="multichoice">
+    <name><text>theory_theme10_artifactory_no04</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>How does SemVer build metadata, such as <code>+build.42</code>, affect version precedence?</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html"><text>It does not affect SemVer version precedence</text></answer>
+    <answer fraction="0" format="html"><text>It increments the PATCH number with each build change</text></answer>
+    <answer fraction="0" format="html"><text>It indicates that the version is incompatible with the previous one</text></answer>
+    <answer fraction="0" format="html"><text>It always indicates a pre-release version</text></answer>
+  </question>
+
+  <question type="multichoice">
+    <name><text>theory_theme10_artifactory_no05</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Which identifier is preferable for specifying the exact contents of a container image during deployment?</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html"><text>The image digest, which uniquely identifies its contents</text></answer>
+    <answer fraction="0" format="html"><text>The latest tag, which can point to different contents over time</text></answer>
+    <answer fraction="0" format="html"><text>The Git branch name, which can change after the build</text></answer>
+    <answer fraction="0" format="html"><text>The Jenkins build number, which is unique only within a job</text></answer>
+  </question>
+
+  <question type="multichoice">
+    <name><text>theory_theme10_artifactory_no06</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>What does a Maven version with the <code>-SNAPSHOT</code> suffix mean?</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html"><text>A version under development for which new interim builds may be published</text></answer>
+    <answer fraction="0" format="html"><text>An immutable release version that cannot be overwritten after publication</text></answer>
+    <answer fraction="0" format="html"><text>The checksum of a published container image</text></answer>
+    <answer fraction="0" format="html"><text>A version that has been retired and is no longer deployed</text></answer>
+  </question>
+
+  <question type="multichoice">
+    <name><text>theory_theme10_artifactory_no07</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>An artifact has passed testing in staging. How should it be prepared for production while preserving the identity of the tested contents?</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html"><text>Promote the same artifact to the next stage without rebuilding it</text></answer>
+    <answer fraction="0" format="html"><text>Rebuild the application with production settings and run the tests again</text></answer>
+    <answer fraction="0" format="html"><text>Change the tested contents and assign them a release version</text></answer>
+    <answer fraction="0" format="html"><text>Create a new build from the same commit instead of using the tested artifact</text></answer>
+  </question>
+
+  <question type="multichoice">
+    <name><text>theory_theme10_artifactory_no08</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>What requirement for promotion to production is established by the process described in the material?</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html"><text>Promotion requires approval and an audit record</text></answer>
+    <answer fraction="0" format="html"><text>The pipeline may publish any artifact directly to production without approval</text></answer>
+    <answer fraction="0" format="html"><text>Approval is given after deployment to confirm that it succeeded</text></answer>
+    <answer fraction="0" format="html"><text>The artifact is rebuilt with production settings before publication</text></answer>
+  </question>
+
+  <question type="multichoice">
+    <name><text>theory_theme10_artifactory_no09</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>How does a remote (proxy) repository work?</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html"><text>It caches external files and fetches them from the source on a cache miss</text></answer>
+    <answer fraction="0" format="html"><text>It combines repositories and routes requests without storing files</text></answer>
+    <answer fraction="0" format="html"><text>It synchronizes internally produced artifacts between Artifactory sites</text></answer>
+    <answer fraction="0" format="html"><text>It stores only artifacts built within the company</text></answer>
+  </question>
+
+  <question type="multichoice">
+    <name><text>theory_theme10_artifactory_no10</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>What is the primary role of a virtual repository?</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html"><text>Provide a single endpoint and route requests to the appropriate repositories</text></answer>
+    <answer fraction="0" format="html"><text>Store its own binaries instead of using local repositories</text></answer>
+    <answer fraction="0" format="html"><text>Cache files from an external source on the client's first request</text></answer>
+    <answer fraction="0" format="html"><text>Synchronize the contents of local repositories between Artifactory sites</text></answer>
+  </question>
+
+  <question type="multichoice">
+    <name><text>theory_theme10_artifactory_no11</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>What characterizes an Artifactory federated repository?</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html"><text>A local repository that synchronizes across Artifactory sites</text></answer>
+    <answer fraction="0" format="html"><text>It routes requests but does not store or synchronize artifacts</text></answer>
+    <answer fraction="0" format="html"><text>It caches packages only from an external registry</text></answer>
+    <answer fraction="0" format="html"><text>It stores metadata but not the binary artifacts themselves</text></answer>
+  </question>
+
+  <question type="multichoice">
+    <name><text>theory_theme10_artifactory_no12</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Which data should be included in a consistent backup of an artifact manager?</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html"><text>Metadata, binary storage, configuration, and encryption keys</text></answer>
+    <answer fraction="0" format="html"><text>Binary objects only, along with their checksums and release tags</text></answer>
+    <answer fraction="0" format="html"><text>The metadata database and Jenkins logs, but not the artifact files</text></answer>
+    <answer fraction="0" format="html"><text>Configuration and agent workspaces, but not the database or keys</text></answer>
+  </question>
+
+  <question type="multichoice">
+    <name><text>theory_theme10_artifactory_no13</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>What is the purpose of a dry run of a cleanup policy?</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html"><text>Show what the rule would delete without actually deleting artifacts</text></answer>
+    <answer fraction="0" format="html"><text>Restore versions that were previously deleted from the storage</text></answer>
+    <answer fraction="0" format="html"><text>Automatically move the latest versions to the release repository</text></answer>
+    <answer fraction="0" format="html"><text>Check whether an external registry is available before clearing the cache</text></answer>
+  </question>
+
+  <question type="multichoice">
+    <name><text>theory_theme10_artifactory_no14</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Why should artifacts be deleted through the repository manager rather than directly from the file system?</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html"><text>Direct deletion can cause files and metadata to become inconsistent</text></answer>
+    <answer fraction="0" format="html"><text>The manager automatically rebuilds versions deleted from disk</text></answer>
+    <answer fraction="0" format="html"><text>The file system cannot store repository binary objects</text></answer>
+    <answer fraction="0" format="html"><text>Deleting through the manager permanently preserves a copy of every artifact</text></answer>
+  </question>
+
+  <question type="multichoice">
+    <name><text>theory_theme10_artifactory_no15</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>How should you verify an artifact's integrity and trust in its signer before deployment?</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html"><text>Compare the hash and verify the signature of a trusted signer</text></answer>
+    <answer fraction="0" format="html"><text>Compare a hash obtained from the same untrusted source</text></answer>
+    <answer fraction="0" format="html"><text>Check that a signature exists without verifying trust in the signer</text></answer>
+    <answer fraction="0" format="html"><text>Rebuild the project from the same branch and compare only the tag name</text></answer>
+  </question>
+
+  <question type="multichoice">
+    <name><text>theory_theme10_artifactory_no16</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Why should artifact scanning be repeated on a schedule, even after publication?</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html"><text>New vulnerability information may become available after publication</text></answer>
+    <answer fraction="0" format="html"><text>The scanner automatically fixes vulnerabilities and changes the published version</text></answer>
+    <answer fraction="0" format="html"><text>An artifact's signature expires after the scanner's first run</text></answer>
+    <answer fraction="0" format="html"><text>Scheduled scanning replaces the checks performed before promotion</text></answer>
+  </question>
+
+  <question type="multichoice">
+    <name><text>theory_theme10_artifactory_no17</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>What is an SBOM?</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html"><text>A machine-readable list of software components and dependencies</text></answer>
+    <answer fraction="0" format="html"><text>A log of repository user activity and permission changes</text></answer>
+    <answer fraction="0" format="html"><text>A checksum used to verify a container image's contents</text></answer>
+    <answer fraction="0" format="html"><text>A plan for deploying an application across environments</text></answer>
+  </question>
+
+  <question type="multichoice">
+    <name><text>theory_theme10_artifactory_no18</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>How should environment variables be handled when publishing build information (build info)?</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html"><text>Exclude secrets and publish only the necessary, safe values</text></answer>
+    <answer fraction="0" format="html"><text>Add all variables to build info, relying on masking only in Jenkins logs</text></answer>
+    <answer fraction="0" format="html"><text>Store secrets in artifact properties for build auditing</text></answer>
+    <answer fraction="0" format="html"><text>Publish hashes of all variables without checking for secrets</text></answer>
+  </question>
+
+  <question type="multichoice">
+    <name><text>theory_theme10_artifactory_no19</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Which sequence represents the artifact traceability chain in the CI/CD process described here?</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html"><text>Commit → CI run → build info → artifact/hash → promotion → deployment</text></answer>
+    <answer fraction="0" format="html"><text>Commit → CI run → artifact → promotion → deployment (without build info or a hash)</text></answer>
+    <answer fraction="0" format="html"><text>CI run → commit → build info → artifact/hash → promotion → deployment</text></answer>
+    <answer fraction="0" format="html"><text>Commit → CI run → build info → artifact/hash → deployment → promotion</text></answer>
+  </question>
+
+  <question type="multichoice">
+    <name><text>theory_theme10_artifactory_no20</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Which of the following is not an artifact created or stored by automation tasks?</p>]]></text>
+    </questiontext>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html"><text>A Git commit SHA that identifies source code</text></answer>
+    <answer fraction="0" format="html"><text>A JAR file produced by a project build</text></answer>
+    <answer fraction="0" format="html"><text>A container image published after a build</text></answer>
+    <answer fraction="0" format="html"><text>A report saved after running tests</text></answer>
+  </question>
+</quiz>
