@@ -4,7 +4,7 @@
   <!-- Category for questions -->
   <question type="category">
     <category>
-      <text>$course$/09_security</text>
+      <text>$course$/09_iac</text>
     </category>
   </question>
 
@@ -13,7 +13,7 @@
       <text>theory_theme09_no01</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>What principle requires granting only the necessary access rights to scripts?</p>]]></text>
+      <text><![CDATA[<p>What is Infrastructure as Code (IaC)?</p>]]></text>
     </questiontext>
     <defaultgrade>1.0000000</defaultgrade>
     <penalty>0.3333333</penalty>
@@ -22,25 +22,25 @@
     <shuffleanswers>true</shuffleanswers>
     <answernumbering>abc</answernumbering>
     <answer fraction="100" format="html">
-      <text>Principle of Least Privilege</text>
+      <text>The practice of managing infrastructure through configuration files</text>
     </answer>
     <answer fraction="0" format="html">
-      <text>Principle of defense in depth</text>
+      <text>A tool for automatically writing application code in different languages</text>
     </answer>
     <answer fraction="0" format="html">
-      <text>Whitelist principle</text>
+      <text>A method of physically configuring servers in a data center manually</text>
     </answer>
     <answer fraction="0" format="html">
-      <text>Principle of trust</text>
+      <text>A set of scripts written by developers outside of working hours</text>
     </answer>
   </question>
-  
+
   <question type="multichoice">
     <name>
       <text>theory_theme09_no02</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>What measure prevents the execution of malicious code through user input?</p>]]></text>
+      <text><![CDATA[<p>Which approach describes the desired state of the infrastructure, and the system itself determines how to achieve it?</p>]]></text>
     </questiontext>
     <defaultgrade>1.0000000</defaultgrade>
     <penalty>0.3333333</penalty>
@@ -49,25 +49,25 @@
     <shuffleanswers>true</shuffleanswers>
     <answernumbering>abc</answernumbering>
     <answer fraction="100" format="html">
-      <text>Validation of data type and format before processing</text>
+      <text>Declarative</text>
     </answer>
     <answer fraction="0" format="html">
-      <text>Encryption of input data before storage</text>
+      <text>Imperative</text>
     </answer>
     <answer fraction="0" format="html">
-      <text>Increasing the buffer size for input data</text>
+      <text>Procedural</text>
     </answer>
     <answer fraction="0" format="html">
-      <text>Using asynchronous input processing</text>
+      <text>Object-oriented</text>
     </answer>
   </question>
-  
+
   <question type="multichoice">
     <name>
       <text>theory_theme09_no03</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>What is Command Injection?</p>]]></text>
+      <text><![CDATA[<p>Which IaC tool uses YAML language and works without agents on target systems?</p>]]></text>
     </questiontext>
     <defaultgrade>1.0000000</defaultgrade>
     <penalty>0.3333333</penalty>
@@ -76,25 +76,25 @@
     <shuffleanswers>true</shuffleanswers>
     <answernumbering>abc</answernumbering>
     <answer fraction="100" format="html">
-      <text>Injection of system commands through user input</text>
+      <text>Ansible</text>
     </answer>
     <answer fraction="0" format="html">
-      <text>Use of system commands in a script</text>
+      <text>Terraform</text>
     </answer>
     <answer fraction="0" format="html">
-      <text>Substitution of system commands in the operating system</text>
+      <text>Puppet</text>
     </answer>
     <answer fraction="0" format="html">
-      <text>Absence of a command in the system</text>
+      <text>Chef</text>
     </answer>
   </question>
-  
+
   <question type="multichoice">
     <name>
       <text>theory_theme09_no04</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>What method is recommended to prevent SQL injection?</p>]]></text>
+      <text><![CDATA[<p>Which language is used in Terraform to describe infrastructure?</p>]]></text>
     </questiontext>
     <defaultgrade>1.0000000</defaultgrade>
     <penalty>0.3333333</penalty>
@@ -103,25 +103,25 @@
     <shuffleanswers>true</shuffleanswers>
     <answernumbering>abc</answernumbering>
     <answer fraction="100" format="html">
-      <text>Parameterized queries</text>
+      <text>HCL</text>
     </answer>
     <answer fraction="0" format="html">
-      <text>String concatenation</text>
+      <text>YAML</text>
     </answer>
     <answer fraction="0" format="html">
-      <text>Use of eval</text>
+      <text>JSON</text>
     </answer>
     <answer fraction="0" format="html">
-      <text>Input sanitization</text>
+      <text>Ruby</text>
     </answer>
   </question>
-  
+
   <question type="multichoice">
     <name>
       <text>theory_theme09_no05</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>What is Path Traversal vulnerability?</p>]]></text>
+      <text><![CDATA[<p>What is idempotence in the context of IaC?</p>]]></text>
     </questiontext>
     <defaultgrade>1.0000000</defaultgrade>
     <penalty>0.3333333</penalty>
@@ -130,25 +130,26 @@
     <shuffleanswers>true</shuffleanswers>
     <answernumbering>abc</answernumbering>
     <answer fraction="100" format="html">
-      <text>Attempt to access files outside the allowed range using `../`</text>
+      <text>A property of an operation where repeated execution does not change the result</text>
     </answer>
     <answer fraction="0" format="html">
-      <text>Directory traversal to find vulnerable files</text>
+      <text>The ability of a system to scale horizontally under increased resource load</text>
     </answer>
     <answer fraction="0" format="html">
-      <text>Use of symbolic links for navigation</text>
+      <text>The ability to safely roll back infrastructure changes without data loss or service
+        disruption</text>
     </answer>
     <answer fraction="0" format="html">
-      <text>Rapid movement through the file system</text>
+      <text>The practice of automatic configuration backup for recovery after failure</text>
     </answer>
   </question>
-  
+
   <question type="multichoice">
     <name>
       <text>theory_theme09_no06</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>What Bash command sets strict mode for script execution?</p>]]></text>
+      <text><![CDATA[<p>What does the DRY principle mean in the context of IaC?</p>]]></text>
     </questiontext>
     <defaultgrade>1.0000000</defaultgrade>
     <penalty>0.3333333</penalty>
@@ -157,25 +158,25 @@
     <shuffleanswers>true</shuffleanswers>
     <answernumbering>abc</answernumbering>
     <answer fraction="100" format="html">
-      <text>set -euo pipefail</text>
+      <text>Don't Repeat Yourself</text>
     </answer>
     <answer fraction="0" format="html">
-      <text>set -x strict</text>
+      <text>Do Repeat Yourself</text>
     </answer>
     <answer fraction="0" format="html">
-      <text>set -v</text>
+      <text>Data Redundancy Yield</text>
     </answer>
     <answer fraction="0" format="html">
-      <text>set -n</text>
+      <text>Dynamic Resource Yield</text>
     </answer>
   </question>
-  
+
   <question type="multichoice">
     <name>
       <text>theory_theme09_no07</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Which of the following methods of storing secrets is the least secure?</p>]]></text>
+      <text><![CDATA[<p>What is "drift detection" in IaC?</p>]]></text>
     </questiontext>
     <defaultgrade>1.0000000</defaultgrade>
     <penalty>0.3333333</penalty>
@@ -184,25 +185,25 @@
     <shuffleanswers>true</shuffleanswers>
     <answernumbering>abc</answernumbering>
     <answer fraction="100" format="html">
-      <text>In the application source code</text>
+      <text>Detecting discrepancies between the code and the actual state of resources</text>
     </answer>
     <answer fraction="0" format="html">
-      <text>In environment variables loaded at runtime</text>
+      <text>Automatic scaling of resources based on current load</text>
     </answer>
     <answer fraction="0" format="html">
-      <text>In a configuration file with restricted permissions</text>
+      <text>Backup of infrastructure configurations for recovery in case of failure</text>
     </answer>
     <answer fraction="0" format="html">
-      <text>In a secrets management system (Vault)</text>
+      <text>Monitoring performance and availability of servers in real-time</text>
     </answer>
   </question>
-  
+
   <question type="multichoice">
     <name>
       <text>theory_theme09_no08</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>What is a `.env` file?</p>]]></text>
+      <text><![CDATA[<p>What type of tasks does Ansible primarily perform?</p>]]></text>
     </questiontext>
     <defaultgrade>1.0000000</defaultgrade>
     <penalty>0.3333333</penalty>
@@ -211,25 +212,25 @@
     <shuffleanswers>true</shuffleanswers>
     <answernumbering>abc</answernumbering>
     <answer fraction="100" format="html">
-      <text>A file for storing environment variables</text>
+      <text>Configuration management</text>
     </answer>
     <answer fraction="0" format="html">
-      <text>A Bash configuration file</text>
+      <text>Infrastructure provisioning</text>
     </answer>
     <answer fraction="0" format="html">
-      <text>An environment variables file for the production environment</text>
+      <text>Resource monitoring</text>
     </answer>
     <answer fraction="0" format="html">
-      <text>An executable script</text>
+      <text>Backup</text>
     </answer>
   </question>
-  
+
   <question type="multichoice">
     <name>
       <text>theory_theme09_no09</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Which file should be used to prevent secrets from being committed to Git?</p>]]></text>
+      <text><![CDATA[<p>What is a "resource" in Terraform?</p>]]></text>
     </questiontext>
     <defaultgrade>1.0000000</defaultgrade>
     <penalty>0.3333333</penalty>
@@ -238,25 +239,25 @@
     <shuffleanswers>true</shuffleanswers>
     <answernumbering>abc</answernumbering>
     <answer fraction="100" format="html">
-      <text>.gitignore</text>
+      <text>The basic building block of infrastructure</text>
     </answer>
     <answer fraction="0" format="html">
-      <text>.gitattributes</text>
+      <text>Any data file used in the project</text>
     </answer>
     <answer fraction="0" format="html">
-      <text>.gitconfig</text>
+      <text>CLI command</text>
     </answer>
     <answer fraction="0" format="html">
-      <text>.gitsecrets</text>
+      <text>Cloud service provider</text>
     </answer>
   </question>
-  
+
   <question type="multichoice">
     <name>
       <text>theory_theme09_no10</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>What is HashiCorp Vault?</p>]]></text>
+      <text><![CDATA[<p>Deployment strategy where two identical production environments are maintained, switching between which ensures safe deployment:</p>]]></text>
     </questiontext>
     <defaultgrade>1.0000000</defaultgrade>
     <penalty>0.3333333</penalty>
@@ -265,25 +266,25 @@
     <shuffleanswers>true</shuffleanswers>
     <answernumbering>abc</answernumbering>
     <answer fraction="100" format="html">
-      <text>A centralized secrets management system</text>
+      <text>Blue-Green Deployment</text>
     </answer>
     <answer fraction="0" format="html">
-      <text>A backup tool</text>
+      <text>Canary Deployment</text>
     </answer>
     <answer fraction="0" format="html">
-      <text>A monitoring system</text>
+      <text>Rolling Update</text>
     </answer>
     <answer fraction="0" format="html">
-      <text>A secure database for log storage</text>
+      <text>Immutable Infrastructure</text>
     </answer>
   </question>
-  
+
   <question type="multichoice">
     <name>
       <text>theory_theme09_no11</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>What does the abbreviation GDPR stand for?</p>]]></text>
+      <text><![CDATA[<p>Ansible file containing a list of target hosts and their grouping for management:</p>]]></text>
     </questiontext>
     <defaultgrade>1.0000000</defaultgrade>
     <penalty>0.3333333</penalty>
@@ -292,25 +293,25 @@
     <shuffleanswers>true</shuffleanswers>
     <answernumbering>abc</answernumbering>
     <answer fraction="100" format="html">
-      <text>General Data Protection Regulation</text>
+      <text>Inventory</text>
     </answer>
     <answer fraction="0" format="html">
-      <text>Global Data Privacy Rules</text>
+      <text>Playbook</text>
     </answer>
     <answer fraction="0" format="html">
-      <text>General Database Protection Rights</text>
+      <text>Role</text>
     </answer>
     <answer fraction="0" format="html">
-      <text>Government Data Processing Regulation</text>
+      <text>Module</text>
     </answer>
   </question>
-  
+
   <question type="multichoice">
     <name>
       <text>theory_theme09_no12</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Which GDPR principle requires collecting only necessary data?</p>]]></text>
+      <text><![CDATA[<p>What is provisioning in the context of IaC?</p>]]></text>
     </questiontext>
     <defaultgrade>1.0000000</defaultgrade>
     <penalty>0.3333333</penalty>
@@ -319,25 +320,25 @@
     <shuffleanswers>true</shuffleanswers>
     <answernumbering>abc</answernumbering>
     <answer fraction="100" format="html">
-      <text>Data minimization</text>
+      <text>Automatic creation and configuration of infrastructure resources</text>
     </answer>
     <answer fraction="0" format="html">
-      <text>Purpose limitation</text>
+      <text>Monitoring the current state of servers and cloud resources</text>
     </answer>
     <answer fraction="0" format="html">
-      <text>Storage limitation</text>
+      <text>Backup of data and system configurations</text>
     </answer>
     <answer fraction="0" format="html">
-      <text>Data accuracy</text>
+      <text>Managing user accounts and access rights</text>
     </answer>
   </question>
-  
+
   <question type="multichoice">
     <name>
       <text>theory_theme09_no13</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>What is secret rotation?</p>]]></text>
+      <text><![CDATA[<p>What is a Terraform state file?</p>]]></text>
     </questiontext>
     <defaultgrade>1.0000000</defaultgrade>
     <penalty>0.3333333</penalty>
@@ -346,25 +347,25 @@
     <shuffleanswers>true</shuffleanswers>
     <answernumbering>abc</answernumbering>
     <answer fraction="100" format="html">
-      <text>Regularly changing secrets to limit the lifetime of compromised data</text>
+      <text>A file containing information about the current state of the managed infrastructure</text>
     </answer>
     <answer fraction="0" format="html">
-      <text>Initial creation and storage of a secret</text>
+      <text>A file with environment variables for running Terraform commands</text>
     </answer>
     <answer fraction="0" format="html">
-      <text>Creating backups of secrets</text>
+      <text>A log file with all executed Terraform operations</text>
     </answer>
     <answer fraction="0" format="html">
-      <text>Auditing access to secrets</text>
+      <text>A configuration file with settings for cloud service providers</text>
     </answer>
   </question>
-  
+
   <question type="multichoice">
     <name>
       <text>theory_theme09_no14</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>Which tool is used to prevent adding secrets to a Git repository?</p>]]></text>
+      <text><![CDATA[<p>What does the <code>terraform plan</code> command do?</p>]]></text>
     </questiontext>
     <defaultgrade>1.0000000</defaultgrade>
     <penalty>0.3333333</penalty>
@@ -373,25 +374,25 @@
     <shuffleanswers>true</shuffleanswers>
     <answernumbering>abc</answernumbering>
     <answer fraction="100" format="html">
-      <text>git-secrets</text>
+      <text>Shows the changes that will be applied without executing them</text>
     </answer>
     <answer fraction="0" format="html">
-      <text>git-lfs</text>
+      <text>Applies all changes to the infrastructure immediately</text>
     </answer>
     <answer fraction="0" format="html">
-      <text>git-flow</text>
+      <text>Creates a backup of the current state of the infrastructure</text>
     </answer>
     <answer fraction="0" format="html">
-      <text>git-hooks</text>
+      <text>Deletes all resources defined in the configuration</text>
     </answer>
   </question>
-  
+
   <question type="multichoice">
     <name>
       <text>theory_theme09_no15</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>How is it recommended to pass secrets in a Jenkins pipeline?</p>]]></text>
+      <text><![CDATA[<p>What is a Terraform provider?</p>]]></text>
     </questiontext>
     <defaultgrade>1.0000000</defaultgrade>
     <penalty>0.3333333</penalty>
@@ -400,26 +401,25 @@
     <shuffleanswers>true</shuffleanswers>
     <answernumbering>abc</answernumbering>
     <answer fraction="100" format="html">
-      <text>Through the Credentials Store using credentials()</text>
+      <text>A plugin for interacting with a specific platform or service</text>
     </answer>
     <answer fraction="0" format="html">
-      <text>Directly in the Jenkinsfile code</text>
+      <text>A company providing cloud services for infrastructure deployment</text>
     </answer>
     <answer fraction="0" format="html">
-      <text>In code comments</text>
+      <text>A file describing all project resources</text>
     </answer>
     <answer fraction="0" format="html">
-      <text>Through URL parameters</text>
-      <text></text>
+      <text>A command to apply changes to the infrastructure</text>
     </answer>
   </question>
-  
+
   <question type="multichoice">
     <name>
       <text>theory_theme09_no16</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>What is the Zero Trust principle?</p>]]></text>
+      <text><![CDATA[<p>What is an Ansible playbook?</p>]]></text>
     </questiontext>
     <defaultgrade>1.0000000</defaultgrade>
     <penalty>0.3333333</penalty>
@@ -428,25 +428,25 @@
     <shuffleanswers>true</shuffleanswers>
     <answernumbering>abc</answernumbering>
     <answer fraction="100" format="html">
-      <text>No system component is trusted by default</text>
+      <text>A YAML file describing tasks to be executed on hosts</text>
     </answer>
     <answer fraction="0" format="html">
-      <text>Trust is established after initial authentication</text>
+      <text>A list of all available Ansible modules for automation</text>
     </answer>
     <answer fraction="0" format="html">
-      <text>Trust all components within the internal network perimeter</text>
+      <text>An inventory file with a list of target hosts</text>
     </answer>
     <answer fraction="0" format="html">
-      <text>Trust is inherited from parent system components</text>
+      <text>A log of all Ansible operations executed on hosts</text>
     </answer>
   </question>
-  
+
   <question type="multichoice">
     <name>
       <text>theory_theme09_no17</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>What data should be encrypted in secure environments?</p>]]></text>
+      <text><![CDATA[<p>What is an Ansible role?</p>]]></text>
     </questiontext>
     <defaultgrade>1.0000000</defaultgrade>
     <penalty>0.3333333</penalty>
@@ -455,25 +455,25 @@
     <shuffleanswers>true</shuffleanswers>
     <answernumbering>abc</answernumbering>
     <answer fraction="100" format="html">
-      <text>Data at rest and in transit</text>
+      <text>A reusable set of tasks, files, and variables for a specific purpose</text>
     </answer>
     <answer fraction="0" format="html">
-      <text>Only data transmitted over the internet</text>
+      <text>User access rights to target servers</text>
     </answer>
     <answer fraction="0" format="html">
-      <text>Only data at rest</text>
+      <text>A type of module for working with databases</text>
     </answer>
     <answer fraction="0" format="html">
-      <text>Only data containing personal information</text>
+      <text>A group of hosts in the inventory file for task execution</text>
     </answer>
   </question>
-  
+
   <question type="multichoice">
     <name>
       <text>theory_theme09_no18</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>What is network segmentation?</p>]]></text>
+      <text><![CDATA[<p>Where is the infrastructure state stored by default in Terraform?</p>]]></text>
     </questiontext>
     <defaultgrade>1.0000000</defaultgrade>
     <penalty>0.3333333</penalty>
@@ -482,25 +482,25 @@
     <shuffleanswers>true</shuffleanswers>
     <answernumbering>abc</answernumbering>
     <answer fraction="100" format="html">
-      <text>Dividing the network into isolated segments with controlled interaction</text>
+      <text><![CDATA[In the local file <code>terraform.tfstate</code>]]></text>
     </answer>
     <answer fraction="0" format="html">
-      <text>Grouping network devices by physical location</text>
+      <text>In a remote S3 bucket</text>
     </answer>
     <answer fraction="0" format="html">
-      <text>Assigning different IP ranges to departments</text>
+      <text>In the memory of the Terraform process</text>
     </answer>
     <answer fraction="0" format="html">
-      <text>Separating production and development networks physically</text>
+      <text>In a PostgreSQL database</text>
     </answer>
   </question>
-  
+
   <question type="multichoice">
     <name>
       <text>theory_theme09_no19</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>What is the purpose of auditing automation systems?</p>]]></text>
+      <text><![CDATA[<p>What is a Terraform module?</p>]]></text>
     </questiontext>
     <defaultgrade>1.0000000</defaultgrade>
     <penalty>0.3333333</penalty>
@@ -509,25 +509,25 @@
     <shuffleanswers>true</shuffleanswers>
     <answernumbering>abc</answernumbering>
     <answer fraction="100" format="html">
-      <text>Checking compliance with security standards and regulatory requirements</text>
+      <text>A reusable container for multiple resources in a project</text>
     </answer>
     <answer fraction="0" format="html">
-      <text>Increasing script execution speed</text>
+      <text>A separate provider for working with a cloud platform</text>
     </answer>
     <answer fraction="0" format="html">
-      <text>Deleting old logs</text>
+      <text>A command to initialize a new Terraform project</text>
     </answer>
     <answer fraction="0" format="html">
-      <text>Installing new software</text>
+      <text>A state file with all created resources</text>
     </answer>
   </question>
-  
+
   <question type="multichoice">
     <name>
       <text>theory_theme09_no20</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>What does the scope of CI/CD pipeline auditing include?</p>]]></text>
+      <text><![CDATA[<p>What is the principle behind immutable infrastructure?</p>]]></text>
     </questiontext>
     <defaultgrade>1.0000000</defaultgrade>
     <penalty>0.3333333</penalty>
@@ -536,25 +536,25 @@
     <shuffleanswers>true</shuffleanswers>
     <answernumbering>abc</answernumbering>
     <answer fraction="100" format="html">
-      <text>Assessing the security and efficiency of continuous integration and delivery processes</text>
+      <text>Replacing servers instead of modifying them during updates</text>
     </answer>
     <answer fraction="0" format="html">
-      <text>Only checking build speed</text>
+      <text>Regularly updating servers in place without rebooting</text>
     </answer>
     <answer fraction="0" format="html">
-      <text>Only analyzing artifact size</text>
+      <text>Using a single server for all development environments</text>
     </answer>
     <answer fraction="0" format="html">
-      <text>Only counting the number of commits</text>
+      <text>Keeping old versions of servers for rollback purposes</text>
     </answer>
   </question>
-  
+
   <question type="multichoice">
     <name>
       <text>theory_theme09_no21</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>What approach is recommended for input validation?</p>]]></text>
+      <text><![CDATA[<p>What is GitOps in the context of infrastructure management?</p>]]></text>
     </questiontext>
     <defaultgrade>1.0000000</defaultgrade>
     <penalty>0.3333333</penalty>
@@ -563,25 +563,25 @@
     <shuffleanswers>true</shuffleanswers>
     <answernumbering>abc</answernumbering>
     <answer fraction="100" format="html">
-      <text>Using allowlists (whitelists) of permitted values</text>
+      <text>Using Git as the single source of truth for infrastructure</text>
     </answer>
     <answer fraction="0" format="html">
-      <text>Using blocklists (blacklists) of forbidden values</text>
+      <text>A tool for automatically committing infrastructure changes to a repository</text>
     </answer>
     <answer fraction="0" format="html">
-      <text>Regular expression pattern matching</text>
+      <text>A method of backing up configurations to a Git repository</text>
     </answer>
     <answer fraction="0" format="html">
-      <text>Length and type checking only</text>
+      <text>The practice of storing application source code together with infrastructure</text>
     </answer>
   </question>
-  
+
   <question type="multichoice">
     <name>
       <text>theory_theme09_no22</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>What is Defense in Depth?</p>]]></text>
+      <text><![CDATA[<p>Which command initializes a new Terraform project?</p>]]></text>
     </questiontext>
     <defaultgrade>1.0000000</defaultgrade>
     <penalty>0.3333333</penalty>
@@ -590,25 +590,25 @@
     <shuffleanswers>true</shuffleanswers>
     <answernumbering>abc</answernumbering>
     <answer fraction="100" format="html">
-      <text>Applying multiple layers of protection</text>
+      <text><![CDATA[<code>terraform init</code>]]></text>
     </answer>
     <answer fraction="0" format="html">
-      <text>Single entry point with maximum protection</text>
+      <text><![CDATA[<code>terraform start</code>]]></text>
     </answer>
     <answer fraction="0" format="html">
-      <text>Network perimeter protection</text>
+      <text><![CDATA[<code>terraform create</code>]]></text>
     </answer>
     <answer fraction="0" format="html">
-      <text>Application-level protection only</text>
+      <text><![CDATA[<code>terraform new</code>]]></text>
     </answer>
   </question>
-  
+
   <question type="multichoice">
     <name>
       <text>theory_theme09_no23</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>What is the recommended rotation frequency for database credentials?</p>]]></text>
+      <text><![CDATA[<p>What is an Ansible module?</p>]]></text>
     </questiontext>
     <defaultgrade>1.0000000</defaultgrade>
     <penalty>0.3333333</penalty>
@@ -617,25 +617,25 @@
     <shuffleanswers>true</shuffleanswers>
     <answernumbering>abc</answernumbering>
     <answer fraction="100" format="html">
-      <text>Every 90 days</text>
+      <text>A ready-to-use block of code for performing a specific task</text>
     </answer>
     <answer fraction="0" format="html">
-      <text>Every 180 days</text>
+      <text>A file with variables for use in a playbook</text>
     </answer>
     <answer fraction="0" format="html">
-      <text>Every 365 days</text>
+      <text>A group of hosts in the inventory file</text>
     </answer>
     <answer fraction="0" format="html">
-      <text>Every day</text>
+      <text>A YAML file describing a sequence of tasks</text>
     </answer>
   </question>
-  
+
   <question type="multichoice">
     <name>
       <text>theory_theme09_no24</text>
     </name>
     <questiontext format="html">
-      <text><![CDATA[<p>What is a "data subject" according to GDPR?</p>]]></text>
+      <text><![CDATA[<p>What is the advantage of versioning IaC code?</p>]]></text>
     </questiontext>
     <defaultgrade>1.0000000</defaultgrade>
     <penalty>0.3333333</penalty>
@@ -644,98 +644,17 @@
     <shuffleanswers>true</shuffleanswers>
     <answernumbering>abc</answernumbering>
     <answer fraction="100" format="html">
-      <text>An individual whose personal data is processed</text>
+      <text>The ability to track infrastructure changes and roll back to previous versions</text>
     </answer>
     <answer fraction="0" format="html">
-      <text>An organization processing data</text>
+      <text>Automatic creation of backups for all servers</text>
     </answer>
     <answer fraction="0" format="html">
-      <text>A server storing data</text>
+      <text>Faster deployment of new application versions</text>
     </answer>
     <answer fraction="0" format="html">
-      <text>Software processing data</text>
+      <text>Automatic installation of security updates on servers</text>
     </answer>
   </question>
-  
-  <question type="multichoice">
-    <name>
-      <text>theory_theme09_no25</text>
-    </name>
-    <questiontext format="html">
-      <text><![CDATA[<p>What GDPR principle requires data to be collected only for specific purposes?</p>]]></text>
-    </questiontext>
-    <defaultgrade>1.0000000</defaultgrade>
-    <penalty>0.3333333</penalty>
-    <hidden>0</hidden>
-    <single>true</single>
-    <shuffleanswers>true</shuffleanswers>
-    <answernumbering>abc</answernumbering>
-    <answer fraction="100" format="html">
-      <text>Purpose limitation</text>
-    </answer>
-    <answer fraction="0" format="html">
-      <text>Data minimization</text>
-    </answer>
-    <answer fraction="0" format="html">
-      <text>Storage limitation</text>
-    </answer>
-    <answer fraction="0" format="html">
-      <text>Accuracy</text>
-    </answer>
-  </question>
-  
-  <question type="multichoice">
-    <name>
-      <text>theory_theme09_no26</text>
-    </name>
-    <questiontext format="html">
-      <text><![CDATA[<p>What should be implemented in CI/CD pipelines to comply with the Storage Limitation principle?</p>]]></text>
-    </questiontext>
-    <defaultgrade>1.0000000</defaultgrade>
-    <penalty>0.3333333</penalty>
-    <hidden>0</hidden>
-    <single>true</single>
-    <shuffleanswers>true</shuffleanswers>
-    <answernumbering>abc</answernumbering>
-    <answer fraction="100" format="html">
-      <text>Mechanisms for automatic data deletion after expiration</text>
-    </answer>
-    <answer fraction="0" format="html">
-      <text>Increasing storage capacity</text>
-    </answer>
-    <answer fraction="0" format="html">
-      <text>Data replication to multiple servers</text>
-    </answer>
-    <answer fraction="0" format="html">
-      <text>Daily backups</text>
-    </answer>
-  </question>
-  
-  <question type="multichoice">
-    <name>
-      <text>theory_theme09_no27</text>
-    </name>
-    <questiontext format="html">
-      <text><![CDATA[<p>What is RoPA in the context of GDPR?</p>]]></text>
-    </questiontext>
-    <defaultgrade>1.0000000</defaultgrade>
-    <penalty>0.3333333</penalty>
-    <hidden>0</hidden>
-    <single>true</single>
-    <shuffleanswers>true</shuffleanswers>
-    <answernumbering>abc</answernumbering>
-    <answer fraction="100" format="html">
-      <text>Record of Processing Activities</text>
-    </answer>
-    <answer fraction="0" format="html">
-      <text>Return of Personal Assets</text>
-    </answer>
-    <answer fraction="0" format="html">
-      <text>Regulation of Privacy Acceptance</text>
-    </answer>
-    <answer fraction="0" format="html">
-      <text>Rights of Processing Administrators</text>
-    </answer>
-  </question>
-  
+
 </quiz>

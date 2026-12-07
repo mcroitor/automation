@@ -3,7 +3,32 @@
     "ignorePaths": [],
     "dictionaryDefinitions": [],
     "dictionaries": ["ru-ru", "en-us"],
-    "words": [],
+    "ignoreRegExpList": [
+        "[\\u0400-\\u04FF]+"
+    ],
+    "words": [
+        "Artifactory",
+        "JFrog",
+        "JFROG",
+        "Sonatype",
+        "SONATYPE",
+        "Nexus",
+        "NuGet",
+        "PyPI",
+        "Harbor",
+        "HARBOR",
+        "Sigstore",
+        "SIGSTORE",
+        "SBOM",
+        "SLSA",
+        "SSDF",
+        "CycloneDX",
+        "SPDX",
+        "myapp",
+        "runbook",
+        "hotfixes",
+        "DEBOIS"
+    ],
     "ignoreWords": [],
     "import": []
 }

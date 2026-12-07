@@ -1,0 +1,42 @@
+# Подключается как второй файл к compose.yaml из IW05.
+services:
+  artifactory-db:
+    image: postgres:16.8
+    environment:
+      POSTGRES_USER: artifactory
+      POSTGRES_DB: artifactory
+      POSTGRES_PASSWORD_FILE: /run/secrets/iw06_db_password
+    secrets:
+      - iw06_db_password
+    volumes:
+      - iw06_db_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U artifactory -d artifactory"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+    networks:
+      - jenkins-network
+  artifactory:
+    image: releases-docker.jfrog.io/jfrog/artifactory-oss:7.104.9
+    depends_on:
+      artifactory-db:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:18082:8082"
+    volumes:
+      - iw06_artifactory_data:/var/opt/jfrog/artifactory
+      - ./private/system.yaml:/var/opt/jfrog/artifactory/etc/system.yaml
+    networks:
+      - jenkins-network
+
+secrets:
+  iw06_db_password:
+    file: ./private/db_password.txt
+
+volumes:
+  iw06_db_data:
+  iw06_artifactory_data:
+
+networks:
+  jenkins-network:
